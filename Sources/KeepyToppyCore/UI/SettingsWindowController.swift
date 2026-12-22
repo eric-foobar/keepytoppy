@@ -76,7 +76,7 @@ private struct SettingsView: View {
                     Label("Permissions", systemImage: "lock.shield")
                 }
         }
-        .frame(width: 470, height: 370)
+        .frame(width: 480, height: 520)
         .onAppear {
             launchAtLoginEnabled = launchAtLogin.isEnabled
             pinManager.refreshPermissions()

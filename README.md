@@ -4,6 +4,18 @@ A fast, lightweight, native macOS menu bar app (macOS 14+) that pins **any windo
 
 Built with pure native Swift, AppKit, SwiftUI, and ScreenCaptureKit, with **zero third-party dependencies**.
 
+![KeepyToppy floating pinned windows over an active editor](docs/screenshots/floating-pin-showcase.png)
+*KeepyToppy pinning a documentation window (with hover controls for opacity, Focus Original, PiP, Ghost Mode, All Spaces, and Unpin) alongside a click-through Ghost Mode terminal over an active editor.*
+
+---
+
+## Screenshots
+
+| Menu Bar Popover | General Settings | Global Shortcuts |
+| :---: | :---: | :---: |
+| ![Menu Bar Popover](docs/screenshots/menu-bar-popover.png) | ![General Settings](docs/screenshots/settings-general.png) | ![Global Shortcuts](docs/screenshots/settings-shortcuts.png) |
+| Pin active windows, pick on screen, adjust opacity, and toggle Ghost Mode from the menu bar. | Configure default placement, auto-hide focus handoff, opacity, refresh rate, and Launch at Login. | Customize system-wide Carbon shortcuts without Input Monitoring permission. |
+
 ---
 
 ## Features
